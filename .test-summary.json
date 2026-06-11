@@ -1,0 +1,11 @@
+{
+  "total": 20,
+  "passing": 20,
+  "spec_files": [
+    "tests/unit/diff.test.ts",
+    "tests/unit/data.test.ts",
+    "tests/e2e/dashboard.spec.ts",
+    "tests/e2e/brief.spec.ts",
+    "tests/e2e/byok.spec.ts"
+  ]
+}
